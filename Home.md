@@ -9,9 +9,15 @@ Built NRF24 module for GPIO on Flipper DevBoard **SUCCESS**
 Sniff Logitech Mice **SUCCESS**
 (list to follow)
 
+
+
+
+
 **SubGHz**
 
+
 _CAR_
+
 
 Test Replay - Replay signal captured outside of range of target vehicle. **SUCCESS**
 
@@ -21,7 +27,12 @@ Test RollBack - only one flipper needed (list of susceptible vehicles to follow)
 
 Test Remote Relay - two Flippers, one to capture one to play the signal
 
+
+
+
+
 **WiFi**
+
 
 Build ESP8266 Deauther **SUCCESS**
 
